@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md Oliur Rahman</title>
+<meta name="description" content="Md Oliur Rahman, Ph.D. student at Louisiana Tech University. Graph machine learning and discrete-event simulation for manufacturing systems.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F4F6F7; --ink:#17212A; --muted:#56636E; --rule:#D3DAE0;
+  --steel:#2C5A78; --amber:#E2A31B; --amber-ink:#7A5200; --node:#FFFFFF;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --paper:#12181D; --ink:#E6EBEF; --muted:#9AA7B2; --rule:#2C363F;
+    --steel:#8DB8D6; --amber:#E9AE2E; --amber-ink:#F2C45E; --node:#1B232A; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:"Barlow Condensed","Arial Narrow",sans-serif;
+  font-size:19px;line-height:1.5}
+a{color:var(--steel);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:2px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+
+/* Hero */
+header{padding:72px 0 24px}
+h1{font-size:clamp(48px,8.4vw,92px);line-height:1;margin:0;font-weight:500;letter-spacing:0}
+.lede{max-width:34em;font-size:23px;line-height:1.45;color:var(--ink);margin:20px 0 0}
+.contact{display:flex;flex-wrap:wrap;gap:12px 24px;margin:24px 0 0;padding:0;list-style:none;font-size:18px}
+.cv-btn{display:inline-block;padding:9px 16px;border:1.5px solid var(--ink);color:var(--ink);
+  text-decoration:none;font-weight:500;border-radius:3px}
+.cv-btn:hover{background:var(--ink);color:var(--paper)}
+.contact li{display:flex;align-items:center}
+
+figure.line{margin:48px 0 0;padding:0}
+figure.line img{display:block;width:100%;height:auto;background:#FFFDFC;border:1px solid var(--rule);border-radius:6px}
+.scroller{overflow-x:auto}
+@media (max-width:760px){.scroller img{min-width:640px}.scroller{margin:0 -16px;padding:0 16px}}
+figcaption{font-size:16.5px;color:var(--muted);max-width:44em;margin-top:12px;line-height:1.5}
+/* Body */
+main{padding:24px 0 80px}
+section{display:grid;grid-template-columns:200px minmax(0,1fr);gap:8px 40px;
+  padding:40px 0;border-top:1px solid var(--rule)}
+section > h2{font-size:17px;font-weight:500;margin:4px 0 0;color:var(--muted);
+  letter-spacing:.01em}
+.body{max-width:44em}
+h3{font-size:21px;font-weight:500;margin:0;line-height:1.3;}
+.theme{font-size:17px;font-weight:500;color:var(--amber-ink);margin:0 0 6px}
+.item + .item{margin-top:32px}
+.meta{color:var(--muted);font-size:17px;margin:2px 0 0}
+.tools{font-size:16.5px;color:var(--muted);margin:10px 0 0}
+ul.pts{margin:10px 0 0;padding-left:1.1em}
+ul.pts li{margin:4px 0}
+ul.pts li::marker{color:var(--muted)}
+.row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:baseline}
+.date{color:var(--muted);font-size:17px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pubs{list-style:none;margin:0;padding:0}
+.pubs li + li{margin-top:16px}
+.pubs .status{display:block;color:var(--muted);font-size:17px;margin-top:2px}
+.me{font-weight:500}
+dl.skills{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:8px 20px}
+dl.skills dt{font-weight:500}
+dl.skills dd{margin:0}
+.plain{list-style:none;margin:0;padding:0}
+.plain li + li{margin-top:8px}
+footer{border-top:1px solid var(--rule);padding:24px 0 48px;color:var(--muted);font-size:16px}
+
+@media (max-width:760px){
+  header{padding-top:48px}
+  .wrap{padding:0 16px}
+  section{grid-template-columns:1fr;padding:32px 0}
+  dl.skills{grid-template-columns:1fr;gap:2px}
+  dl.skills dd{margin-bottom:10px}
+  .lede{font-size:21px}
+}
+@media print{
+  figure.line{display:none}
+  body{background:#fff;color:#000}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Md Oliur Rahman</h1>
+  <p class="lede">Ph.D. student at Louisiana Tech University. I build simulations of production lines and train graph neural networks to predict where they will bottleneck next.</p>
+  <ul class="contact">
+    <li><a class="cv-btn" href="cv.pdf">Download CV (PDF)</a></li>
+    <li><a href="mailto:mor007@latech.edu">mor007@latech.edu</a></li>
+    <li><a href="https://github.com/md-oliur-rahman">GitHub</a></li>
+    <li>Ruston, Louisiana</li>
+    <!-- Add your profiles by removing the comment marks and pasting your URLs:
+    <li><a href="https://www.linkedin.com/in/YOUR-HANDLE">LinkedIn</a></li>
+    <li><a href="https://scholar.google.com/citations?user=YOUR-ID">Google Scholar</a></li>
+    -->
+  </ul>
+
+  <figure class="line">
+    <div class="scroller" tabindex="0" aria-label="Production line diagram, scroll sideways on small screens">
+      <img src="line.png" width="1129" height="446" alt="A three-machine serial line. M1 runs at 20 parts per hour but is blocked because the buffer after it is full. M2 runs at only 5 parts per hour and is the bottleneck that limits system throughput. M3 runs at 20 parts per hour but is starved because the buffer before it is empty.">
+    </div>
+    <figcaption>A bottleneck shows up in the buffers around it: the machine before it gets blocked and the machine after it gets starved. My thesis represents machines and buffers as nodes in a graph, so a model can learn these patterns and predict which machine will limit the line next.</figcaption>
+  </figure>
+</header>
+
+<main>
+
+<section id="about" aria-labelledby="h-about">
+  <h2 id="h-about">About</h2>
+  <div class="body">
+    <p style="margin-top:0">I work at the intersection of industrial engineering and machine learning. Alongside my research, I have spent more than three and a half years with Louisiana Tech's Industrial Training and Assessment Center (ITAC), carrying out on-site assessments at more than 20 industrial facilities. I hold the U.S. DOE ITAC certificate.</p>
+    <p>I'm looking for internships in industrial engineering, data analysis, supply chain analytics and industrial AI.</p>
+  </div>
+</section>
+
+<section id="research" aria-labelledby="h-research">
+  <h2 id="h-research">Research</h2>
+  <div class="body">
+
+    <article class="item">
+      <p class="theme">Industrial AI and manufacturing systems</p>
+      <h3>GNN-based bottleneck prediction in production lines</h3>
+      <p class="meta">Ph.D. thesis</p>
+      <ul class="pts">
+        <li>Built a SimPy discrete-event simulator of serial production lines with windowed feature extraction and leakage-safe bottleneck labeling.</li>
+        <li>Proposed a heterogeneous machine–buffer graph that captures early-warning bottleneck signals missed by static edge-weight models.</li>
+        <li>Benchmarking GCN, GraphSAGE and GAT against persistence, logistic regression, gradient boosting and utilization-rule baselines.</li>
+        <li>Evaluating next-window prediction accuracy, interpretability and transfer across line topologies.</li>
+      </ul>
+      <p class="tools">Python, SimPy, PyTorch Geometric</p>
+    </article>
+
+    <article class="item">
+      <p class="theme">Human factors and cognitive workload</p>
+      <h3>Bipartite graph model for mental workload prediction from fNIRS</h3>
+      <ul class="pts">
+        <li>Developing a bipartite graph neural network that classifies four mental workload levels (0- to 3-back) from prefrontal fNIRS signals.</li>
+        <li>Using the open fNIRS2MW dataset (68 participants, N-back tasks) with HbO/HbR features from 30-second workload windows.</li>
+        <li>Evaluating cross-subject generalization with subject-wise splits against a Random Forest baseline.</li>
+      </ul>
+      <p class="tools">Python, PyTorch Geometric, fNIRS</p>
+    </article>
+
+    <article class="item">
+      <p class="theme">Statistical analysis and energy systems</p>
+      <h3>Spatiotemporal variability of solar irradiance in the MALT region</h3>
+      <ul class="pts">
+        <li>Ran a factorial analysis of global tilted irradiance across Mississippi, Arkansas, Louisiana and Texas.</li>
+        <li>Applied two-way ANOVA, Hsu's MCB and PCA to rank sites and tilt configurations for solar deployment decisions.</li>
+      </ul>
+      <p class="tools">Design of experiments, ANOVA, PCA</p>
+    </article>
+
+    <article class="item">
+      <p class="theme">Computer vision and remote sensing</p>
+      <h3>Super-resolution CNN for land cover classification</h3>
+      <ul class="pts">
+        <li>Applied a super-resolution convolutional neural network (SRCNN) to upscale medium-resolution Landsat-7 imagery of the Sundarbans forest.</li>
+        <li>Benchmarked SRCNN against bilinear and bicubic interpolation; SRCNN reduced pixel misclassification under standard land-cover classifiers.</li>
+      </ul>
+      <p class="tools">CNN, SRCNN, Landsat</p>
+    </article>
+
+  </div>
+</section>
+
+<section id="experience" aria-labelledby="h-exp">
+  <h2 id="h-exp">Experience</h2>
+  <div class="body">
+    <article class="item">
+      <div class="row"><h3>Graduate Research Assistant, Industrial Training &amp; Assessment Center (ITAC)</h3><span class="date">2023 – present</span></div>
+      <p class="meta">Louisiana Tech University, Ruston, LA</p>
+      <ul class="pts">
+        <li>Conducted on-site assessments at 20+ industrial facilities, deploying data loggers to measure equipment and process performance.</li>
+        <li>Analyze plant data to identify energy, productivity, and cost-saving opportunities; support economic feasibility of recommendations.</li>
+      </ul>
+    </article>
+    <article class="item">
+      <div class="row"><h3>Instructor of Record, Industrial Sustainability</h3><span class="date">Summer 2024 &amp; 2026</span></div>
+      <p class="meta">Louisiana Tech University, Ruston, LA</p>
+      <ul class="pts">
+        <li>Taught GHG accounting, wastewater calculations, compressor efficiency, building energy systems, economic feasibility analysis, lean manufacturing, and data loggers.</li>
+      </ul>
+    </article>
+    <article class="item">
+      <div class="row"><h3>Trainer, U.S. EPA Pollution Prevention (P2) Program</h3><span class="date">Aug 2026</span></div>
+      <p class="meta">EPA P2 Training, New Orleans, LA</p>
+      <ul class="pts">
+        <li>Trained staff from collaborating organizations in industrial energy efficiency assessment and best practices.</li>
+      </ul>
+    </article>
+    <article class="item">
+      <div class="row"><h3>Teaching Assistant, Capstone Senior Design (MEEN 480/481/482)</h3><span class="date">2023 – present</span></div>
+      <p class="meta">Louisiana Tech University, Ruston, LA</p>
+      <ul class="pts">
+        <li>Grade mid-term and final design reports, manage project reimbursements, and advised a student design team.</li>
+      </ul>
+    </article>
+    <article class="item">
+      <div class="row"><h3>Industrial Attachment Trainee</h3><span class="date">2020</span></div>
+      <p class="meta">Bangladesh Cable Shilpa Limited (BCSL), Khulna, Bangladesh</p>
+      <ul class="pts">
+        <li>Training on cable manufacturing processes from raw material to finished product across production lines.</li>
+        <li>Studied quality control procedures and inspection methods for telecommunication cables.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section id="education" aria-labelledby="h-edu">
+  <h2 id="h-edu">Education</h2>
+  <div class="body">
+    <article class="item">
+      <div class="row"><h3>Ph.D., Engineering (Micro &amp; Nanoscale Systems)</h3><span class="date">Expected Mar 2028</span></div>
+      <p class="meta">Louisiana Tech University. Adviser: Dr. Jun-Ing Ker</p>
+    </article>
+    <article class="item">
+      <div class="row"><h3>M.S., Mechanical Engineering</h3><span class="date">Nov 2024</span></div>
+      <p class="meta">Louisiana Tech University</p>
+    </article>
+    <article class="item">
+      <div class="row"><h3>B.S., Mechanical Engineering</h3><span class="date">May 2022</span></div>
+      <p class="meta">Bangladesh University of Engineering &amp; Technology (BUET)</p>
+    </article>
+  </div>
+</section>
+
+<section id="publications" aria-labelledby="h-pub">
+  <h2 id="h-pub">Publications</h2>
+  <div class="body">
+    <ol class="pubs">
+      <li><span class="me">Rahman, M. O.</span>, Fendley, and Ker, J.-I. Spatial and temporal variability of global tilted irradiance in the Mississippi-Arkansas-Louisiana-Texas region: a factorial analysis.<span class="status">Under review, Journal of Renewable and Sustainable Energy (2026)</span></li>
+      <li><span class="me">Rahman, M. O.</span> Bipartite graph neural network for fNIRS-based mental workload classification.<span class="status">In preparation</span></li>
+      <li><span class="me">Rahman, O.</span>, Pritom, R., and Islam, M. Enhancing the hydrogen evolution reaction (HER) activity of Cr<sub>2</sub>TiC<sub>2</sub> MXenes by sulfur functionalization.<span class="status">Submitted, ACS Applied Materials &amp; Interfaces</span></li>
+      <li>Bose, P., Halder, D., <span class="me">Rahman, O.</span>, and Pial, T. H. Effectivity of super resolution convolutional neural network for the enhancement of land cover classification from medium resolution satellite images.<span class="status"><a href="https://arxiv.org/abs/2207.02301">arXiv:2207.02301</a> (2022)</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="skills" aria-labelledby="h-skills">
+  <h2 id="h-skills">Skills</h2>
+  <div class="body">
+    <dl class="skills">
+      <dt>Programming and data analysis</dt><dd>Python, SQL, PyTorch, PyTorch Geometric, NetworkX, MATLAB, R</dd>
+      <dt>Simulation and optimization</dt><dd>SimPy (discrete-event simulation), COMSOL, ANSYS, LAMMPS, OpenFOAM</dd>
+      <dt>Statistics and quality</dt><dd>Design of experiments, ANOVA, multiple comparisons, PCA, Minitab, Six Sigma, lean manufacturing</dd>
+      <dt>CAD</dt><dd>SolidWorks, AutoCAD</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="certifications" aria-labelledby="h-cert">
+  <h2 id="h-cert">Certifications and awards</h2>
+  <div class="body">
+    <ul class="plain">
+      <li>U.S. DOE Industrial Training and Assessment Center (ITAC) Certificate</li>
+      <li>Databases and SQL for Data Science with Python, IBM via Coursera (2026)</li>
+      <li>Six Sigma Green Belt, Louisiana Tech University</li>
+      <li>ICT Innovation Fund (2017–18), ICT Division, Government of Bangladesh, for an electronic health-record management solution</li>
+      <li>Finalist, Shell Eco-marathon Asia 2016</li>
+      <li>Runner-up, Eco-run Bangladesh 2016 (JICA), for fuel-efficient vehicle design</li>
+    </ul>
+  </div>
+</section>
+
+<section id="leadership" aria-labelledby="h-lead">
+  <h2 id="h-lead">Service and leadership</h2>
+  <div class="body">
+    <ul class="plain">
+      <li>Peer reviewer, <i>Measurement Science and Technology</i> (IOP Publishing)</li>
+      <li>Co-founder and director, SantarHut, a grocery e-commerce startup</li>
+      <li>Director, Science Pathshala (2018–2020), an ed-tech startup</li>
+      <li>Treasurer, BUET Automobile Club (2018)</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer>Last updated December 2026.</footer>
+</div>
+</body>
+</html>
